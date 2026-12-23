@@ -2,7 +2,7 @@
 
 **Play:** https://darrenb276.github.io/MDZ-Reimagined-Web/
 
-This is **MDZ+ Reimagined** (2.3.9-mp27c4) in your browser: the same game as the Android APK, the PC build and the [iOS app](https://github.com/DarrenB276/MDZ-Reimagined-iOS), file for file. It plays on the same multiplayer servers.
+This is **MDZ+ Expansion Edition** (3.0.0-mp29a) in your browser: the same game as the Android APK, the PC build and the [iOS app](https://github.com/DarrenB276/MDZ-Reimagined-iOS), file for file. It plays on the same multiplayer servers.
 
 - Use Chrome, Edge, Firefox or Safari, on PC or phone. Keep the tab in front while you play: browsers pause hidden tabs.
 - Your single-player saves stay in this browser. Saves > Back up all makes a .zip you can restore here or in another browser.
